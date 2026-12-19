@@ -1,0 +1,16 @@
+{
+  "name": "fiyat-tahmin-online",
+  "version": "1.0.0",
+  "description": "45 görselli, farklı cihazlardan gerçek zamanlı 1v1 fiyat tahmin oyunu (Node.js + Socket.IO)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
